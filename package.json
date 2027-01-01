@@ -1,0 +1,25 @@
+{
+  "name": "playwright-bdd-framework",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A beginner-friendly Cucumber BDD framework using Playwright and TypeScript",
+  "type": "commonjs",
+  "engines": {
+    "node": "22 || 24 || >=26"
+  },
+  "scripts": {
+    "test:bdd": "ts-node test-runner/runner.ts",
+    "test:bdd:html": "ts-node test-runner/runner.ts",
+    "test:bdd:headed": "ts-node test-runner/runner.ts --headed"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "@types/node": "^22.19.0",
+    "playwright": "^1.56.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1"
+  }
+}

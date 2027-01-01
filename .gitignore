@@ -1,0 +1,15 @@
+node_modules/
+
+reports/*.json
+reports/*.html
+screenshots/*.png
+test-results/
+playwright-report/
+allure-results/
+allure-report/
+
+.env
+.env.*
+!.env.example
+
+.DS_Store
